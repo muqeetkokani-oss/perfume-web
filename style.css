@@ -1,0 +1,178 @@
+/* Fonts */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #111;
+    color: #f5f5f5;
+    text-align: center;
+}
+
+/* Header */
+header {
+    padding: 20px 0;
+    border-bottom: 1px solid gold;
+    background: linear-gradient(180deg, #000000, #111111);
+}
+
+.header-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: gold;
+    margin: 0;
+}
+
+.tagline {
+    font-style: italic;
+    color: #ddd;
+    margin-top: 5px;
+}
+
+/* Products Section */
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px 20px;
+}
+
+.card {
+    background: #1c1c1c;
+    border: 1px solid gold;
+    border-radius: 15px;
+    width: 250px;
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.4);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    color: gold;
+}
+
+.card p {
+    margin: 5px 0 10px;
+    font-weight: bold;
+    color: #fff;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+}
+
+/* Cart */
+.cart {
+    margin-top: 40px;
+    border-top: 1px solid gold;
+    padding: 20px 0;
+}
+
+.cart h2 {
+    color: gold;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Checkout Form */
+#checkout {
+    margin-top: 30px;
+}
+
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #222;
+    color: #fff;
+}
+
+.hidden {
+    display: none;
+}
+button {
+    background: gold;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #e6c200;
+    transform: scale(1.1) rotate(-2deg);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.5);
+}
+
+/* Responsive */
+@media screen and (max-width: 800px){
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
+/* Fade-in animation for cards */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.products .card {
+    opacity: 0;
+    animation: fadeInUp 0.8s forwards;
+}
+
+/* Stagger animation delay */
+.products .card:nth-child(1) {
+    animation-delay: 0.2s;
+}
+.products .card:nth-child(2) {
+    animation-delay: 0.4s;
+}
+.products .card:nth-child(3) {
+    animation-delay: 0.6s;
+}

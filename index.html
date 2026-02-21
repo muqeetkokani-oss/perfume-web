@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HM FRAGRANCE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <h1>HM FRAGRANCE</h1>
+    </div>
+    <p class="tagline">Luxury Inspired Fragrances</p>
+</header>
+
+<section class="products">
+    <div class="card">
+        <img src="images/Gemini_Generated_Image_ihrvu9ihrvu9ihrv.png">
+        <h3>Oud</h3>
+        <p>3Oml</p>
+        <p><b>RS 1800</b></p>
+        <button onclick="addToCart('Royal Oud',1800)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="images/Gemini_Generated_Image_o0f3q4o0f3q4o0f3.png">
+        <h3>AVENTUS CREED</h3>
+            <p>3Oml</p>
+           <p><b>RS 1800</b></p>
+        <button onclick="addToCart('Aventus Creed',1800)">Add to Cart</button>
+    </div>
+
+    <div class="card">
+        <img src="images/p.png">
+        <h3>Enternity</h3>
+            <p>3Oml</p>
+           <p><b>RS 1800</b></p>
+        <button onclick="addToCart('Enternity',1800)">Add to Cart</button>
+    </div>
+</section>
+
+<div class="cart">
+    <h2>Cart</h2>
+    <ul id="cartItems"></ul>
+    <p id="total"></p>
+    <button class="checkout-btn" onclick="showCheckout()">Checkout (COD)</button>
+</div>
+
+<section id="checkout" class="hidden">
+    <h2>Cash on Delivery</h2>
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="text" id="phone" placeholder="Phone Number">
+    <input type="text" id="address" placeholder="Full Address">
+    <button class="checkout-btn" onclick="placeOrder()">Place Order</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
